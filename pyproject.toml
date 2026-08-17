@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-browser-agent"
+version = "0.1.0"
+description = "Self-healing browser automation driven by natural language + LLM-based DOM element resolution"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Sidharth Kumar" }
+]
+keywords = ["browser-automation", "llm", "playwright", "ai-agent", "self-healing", "web-scraping"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Testing",
+    "Topic :: Internet :: WWW/HTTP :: Browsers",
+]
+dependencies = [
+    "playwright>=1.40.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0", "ruff>=0.4.0"]
+groq = ["groq>=0.11.0"]
+openai = ["openai>=1.0.0"]
+
+[project.urls]
+Homepage = "https://github.com/justifysiddh/llm-browser-agent"
+Issues = "https://github.com/justifysiddh/llm-browser-agent/issues"
+
+[tool.setuptools.packages.find]
+include = ["llm_browser_agent*"]
